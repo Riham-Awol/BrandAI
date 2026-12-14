@@ -154,3 +154,11 @@ Phase-specific limitations are listed in [docs/PHASE_STATUS.md](docs/PHASE_STATU
   loader (build-time tool, no user input). The suggested fix is a Prisma downgrade; not applied.
 - shadcn components were written by hand because the shadcn registry was unreachable from the
   build environment; the CLI works with the committed `components.json`.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
